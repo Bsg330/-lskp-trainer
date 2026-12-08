@@ -422,3 +422,6 @@ button,a,.lesson-tab{touch-action:manipulation}
 
 /* 1.6.11: vollständiges Academy-Logo mit sicherem Abstand */
 .welcome168 img{width:min(70vw,285px);max-height:32dvh;object-fit:contain;flex-shrink:1;}
+
+/* 1.6.12: viewport-based layout, no resize reload */
+.knowledge-text{display:block;width:100%;max-width:100%;margin:12px 0;padding:12px;border:1px solid #7994af;border-radius:12px;background:#102e4c;color:#fff;font:inherit;font-size:16px;resize:vertical}.knowledge-answer{white-space:pre-wrap;overflow-wrap:anywhere}main,.card,.answers,.stack{min-width:0}img{max-width:100%;height:auto}.card h3,.wide,.answers button{overflow-wrap:anywhere}@media(min-width:850px){main{max-width:1080px}.v153-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:390px){main{padding-left:10px;padding-right:10px}.v153-grid{grid-template-columns:1fr}.v153-grid button{min-height:70px}}@media(orientation:landscape) and (max-height:520px){.v153-hero{min-height:150px}.welcome168{min-height:90dvh}}
